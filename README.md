@@ -1,4 +1,4 @@
-#Upgrade do meu portifólio
+# Upgrade do meu portifólio
 
 Esse projeto teve o inicio em 2025 como uma atividade acadêmica no 1º semestre da faculdade, utilizando apenas HTML e CSS básicos.
 
